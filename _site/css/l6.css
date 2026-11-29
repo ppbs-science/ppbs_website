@@ -1085,6 +1085,7 @@ img[src*="figure-gfm"] {
 .contribution-filters button { cursor: pointer; font-weight: 800; }
 .contribution-filters button:hover { background: var(--ink); color: #fff; }
 .contribution-count { margin: 0 0 20px; font-size: .88rem; font-weight: 700; }
+.contribution-updated { margin: 20px 0; color: var(--gray); font-size: .82rem; font-weight: 700; }
 .contribution-register { display: grid; gap: 18px; }
 .contribution-card { border: 1px solid var(--ink); background: #fff; }
 .contribution-card[hidden] { display: none; }

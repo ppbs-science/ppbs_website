@@ -52,3 +52,13 @@ Use this form to add or update your participation or profile on the PPBS investi
 ## Response notifications
 
 For each form, Google Forms → Responses → More → **Get email notifications for new responses** is enabled for `falafla@gmail.com`. This sends the owner an alert for every submission without exposing response data on the public website.
+
+This setting belongs to Google Forms rather than the website repository. It should be checked periodically and after ownership or account changes. The public website therefore says that the form is *configured* to notify the PI rather than promising that every future notification will be delivered.
+
+## Public contribution-data pipeline
+
+The project-level Tenzing sheets remain private working records. The website publishes only the reviewed fields in `data/contributions.json`; email addresses, private amounts, conflicts of interest, secondary affiliations, and other governance fields are excluded and blocked by validation.
+
+Production builds normally validate and reuse that committed public snapshot. This makes deployment repeatable without making the Drive sheets public or storing a Google access token in the repository. To refresh from the private project-sheets folder, set `PPBS_TENZING_FOLDER_ID` and a short-lived `GOOGLE_DRIVE_ACCESS_TOKEN`, run `npm run sync:contributions`, review the resulting public diff, and commit it. An index can instead be supplied through `PPBS_CONTRIBUTIONS_INDEX_URL`; private linked sheets still require the access token.
+
+Set `PPBS_REQUIRE_CONTRIBUTIONS_REFRESH=true` in a dedicated refresh job when falling back to the committed snapshot should be treated as an error. Do not set it in ordinary Netlify builds until durable private-sheet credentials and an explicit review gate are in place.

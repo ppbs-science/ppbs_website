@@ -7,6 +7,7 @@ const OUTPUT = path.join(ROOT, 'data', 'contributions.json');
 const INDEX_URL = process.env.PPBS_CONTRIBUTIONS_INDEX_URL || '';
 const FOLDER_ID = process.env.PPBS_TENZING_FOLDER_ID || '';
 const GOOGLE_ACCESS_TOKEN = process.env.GOOGLE_DRIVE_ACCESS_TOKEN || '';
+const REQUIRE_REFRESH = truthy(process.env.PPBS_REQUIRE_CONTRIBUTIONS_REFRESH);
 
 const ROLE_COLUMNS = [
   'Conceptualization', 'Data curation', 'Formal analysis', 'Funding acquisition',
@@ -52,6 +53,17 @@ function googleCsvUrl(value) {
   if (!match) return value;
   const gid = url.searchParams.get('gid') || (url.hash.match(/gid=(\d+)/) || [])[1];
   return `https://docs.google.com/spreadsheets/d/${match[1]}/export?format=csv${gid ? `&gid=${gid}` : ''}`;
+}
+
+function googleSpreadsheetId(value) {
+  const text = safeText(value);
+  if (!text) return '';
+  try {
+    const url = new URL(text);
+    return (url.pathname.match(/\/spreadsheets\/d\/([A-Za-z0-9_-]+)/) || [])[1] || '';
+  } catch {
+    return '';
+  }
 }
 
 function safeText(value) {
@@ -162,6 +174,10 @@ async function readProjectPeople(project) {
     return rowsToObjects(await sheetValues(project.__spreadsheetId, 'Contributors!A1:AJ1000'));
   }
   if (!project['Tenzing Link']) throw new Error('Tenzing Link is missing');
+  const spreadsheetId = googleSpreadsheetId(project['Tenzing Link']);
+  if (spreadsheetId && GOOGLE_ACCESS_TOKEN) {
+    return rowsToObjects(await sheetValues(spreadsheetId, 'Contributors!A1:AJ1000'));
+  }
   return fetchCsv(project['Tenzing Link']);
 }
 
@@ -170,7 +186,12 @@ async function sync() {
     const existing = JSON.parse(fs.readFileSync(OUTPUT, 'utf8'));
     const errors = validate(existing.records || []);
     if (errors.length) throw new Error(errors.join('\n'));
-    console.log('PPBS_CONTRIBUTIONS_INDEX_URL is not set; validated the committed public cache.');
+    if (existing.simulated === true) throw new Error('The committed public contribution cache is marked as simulated.');
+    if (REQUIRE_REFRESH) {
+      throw new Error('A live contribution refresh is required, but neither PPBS_CONTRIBUTIONS_INDEX_URL nor PPBS_TENZING_FOLDER_ID is configured.');
+    }
+    const snapshot = safeText(existing.generated_at) || 'date unavailable';
+    console.log(`No live contribution source is configured; validated the approved public snapshot from ${snapshot}.`);
     return;
   }
 
@@ -202,6 +223,7 @@ async function sync() {
   fs.writeFileSync(OUTPUT, `${JSON.stringify({
     generated_at: new Date().toISOString(),
     source: FOLDER_ID ? 'google-drive-folder' : 'google-sheets-index',
+    simulated: false,
     records
   }, null, 2)}\n`);
   console.log(`Wrote ${records.length} approved public contribution records from ${projects.length} projects.`);
@@ -214,4 +236,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { ROLE_COLUMNS, discoverFolderProjects, googleCsvUrl, normalizeContributor, parseCsv, rowsToObjects, safeHttpUrl, truthy, validate };
+module.exports = { ROLE_COLUMNS, discoverFolderProjects, googleCsvUrl, googleSpreadsheetId, normalizeContributor, parseCsv, rowsToObjects, safeHttpUrl, truthy, validate };

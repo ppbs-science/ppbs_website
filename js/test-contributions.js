@@ -1,6 +1,7 @@
 const assert = require('assert');
 const {
   googleCsvUrl,
+  googleSpreadsheetId,
   normalizeContributor,
   parseCsv,
   safeHttpUrl,
@@ -16,6 +17,11 @@ assert.strictEqual(
   googleCsvUrl('https://docs.google.com/spreadsheets/d/12345678901234567890/edit#gid=42'),
   'https://docs.google.com/spreadsheets/d/12345678901234567890/export?format=csv&gid=42'
 );
+assert.strictEqual(
+  googleSpreadsheetId('https://docs.google.com/spreadsheets/d/12345678901234567890/edit#gid=42'),
+  '12345678901234567890'
+);
+assert.strictEqual(googleSpreadsheetId('https://example.org/not-a-sheet'), '');
 assert.strictEqual(safeHttpUrl('javascript:alert(1)'), '');
 
 const record = normalizeContributor(

@@ -122,6 +122,15 @@ function validateJsonData() {
   if (!contributions || !Array.isArray(contributions.records)) {
     fail('contributions.json: expected an object with a records array');
   } else {
+    if (!contributions.generated_at || Number.isNaN(Date.parse(contributions.generated_at))) {
+      fail('contributions.json: generated_at must be a valid date');
+    }
+    if (!contributions.source || typeof contributions.source !== 'string') {
+      fail('contributions.json: source is required');
+    }
+    if (contributions.simulated === true) {
+      fail('contributions.json: simulated records must not be published');
+    }
     for (const record of contributions.records) {
       if (!record.full_name || !record.project_name || !Array.isArray(record.roles) || !record.roles.length) {
         fail('contributions.json: every public record needs full_name, project_name, and at least one role');

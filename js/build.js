@@ -307,10 +307,14 @@ function safeExternalUrl(value) {
 
 function buildContributionRegister() {
   const file = path.join(DATA, 'contributions.json');
-  if (!fs.existsSync(file)) return { records: '', areas: '<option value="">All</option>', countries: '<option value="">All</option>', languages: '<option value="">All</option>', roles: '<option value="">All</option>' };
+  if (!fs.existsSync(file)) return { records: '', updated: 'Public register snapshot date unavailable.', areas: '<option value="">All</option>', countries: '<option value="">All</option>', languages: '<option value="">All</option>', roles: '<option value="">All</option>' };
 
   const source = readJSON(file);
   const records = Array.isArray(source.records) ? source.records : [];
+  const generatedAt = new Date(source.generated_at);
+  const updated = Number.isNaN(generatedAt.getTime())
+    ? 'Public register snapshot date unavailable.'
+    : `Public register snapshot: ${new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(generatedAt)}.`;
   const byProject = new Map();
 
   for (const record of records) {
@@ -361,6 +365,7 @@ function buildContributionRegister() {
 
   return {
     records: cards,
+    updated,
     areas: `<option value="">All contribution areas</option>${allAreas.map(contributionOption).join('')}`,
     countries: `<option value="">All countries and contexts</option>${allCountries.map(contributionOption).join('')}`,
     languages: `<option value="">All languages</option>${allLanguages.map(contributionOption).join('')}`,
@@ -598,6 +603,7 @@ function buildPage(page) {
     const contributions = buildContributionRegister();
     template = template
       .replace('{{contribution_records}}', contributions.records)
+      .replace('{{contribution_updated}}', contributions.updated)
       .replace('{{area_options}}', contributions.areas)
       .replace('{{country_options}}', contributions.countries)
       .replace('{{language_options}}', contributions.languages)
