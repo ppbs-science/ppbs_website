@@ -14,9 +14,10 @@
     "position": "PhD Candidate in Political Science",
     "photo": "img/team/JH.png",
     "bio": "PhD candidate in Political Science at Luiss University in Rome. With a Research Master's degree in Psychology from the University of Amsterdam, she studies the social and psychological foundations of political attitudes and behaviour, polarisation, ideology, and democratic resilience.",
-    "contact": { "url": "https://www.linkedin.com/in/jasmin-hagemann-284585227/", "icon": "linkedin" },
+    "contact": { "url": "mailto:jhagemann@luiss.it", "icon": "email" },
     "profile": { "url": "https://phd.luiss.it/politics/about-us/current-phd-candidates/jasmin-hagemann/", "icon": "website", "label": "Luiss doctoral profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/jasmin-hagemann-284585227/", "icon": "linkedin" },
       { "url": "https://hotpolitics.eu/team/", "icon": "website", "label": "Hot Politics Lab profile" }
     ],
     "sort_order": 1
@@ -52,9 +53,10 @@
     "position": "Assistant Professor of Interdisciplinary Social Science",
     "photo": "img/team/flavio.png",
     "bio": "Assistant Professor of Interdisciplinary Social Science at Utrecht University and Principal Investigator of PPBS. His research examines ideology, anti-democratic attitudes, and political behaviour, alongside open, reproducible, and inclusive approaches to research and higher education.",
-    "contact": { "url": "https://www.linkedin.com/in/flavio-azevedo-571a371aa", "icon": "linkedin" },
+    "contact": { "url": "mailto:f.a.azevedo@uu.nl", "icon": "email" },
     "profile": { "url": "https://flavioazevedo.com/", "icon": "website" },
     "links": [
+      { "url": "https://www.linkedin.com/in/flavio-azevedo-571a371aa", "icon": "linkedin" },
       { "url": "https://www.uu.nl/staff/FAAzevedo", "icon": "website", "label": "Utrecht University profile" },
       { "url": "https://scholar.google.com/citations?user=O2Mp3ygAAAAJ&hl=en", "icon": "scholar" },
       { "url": "https://orcid.org/0000-0001-9000-8513", "icon": "orcid" }
@@ -79,7 +81,7 @@
     "position": "Full Professor of Comparative Politics",
     "photo": "img/team/AK.png",
     "bio": "Full Professor of Comparative Politics at the University of Cologne and Director of the Cologne Center for Comparative Politics. His research focuses on political institutions, federalism and decentralisation, party systems, and comparative political economy.",
-    "contact": { "url": "mailto:comparative.office@wiso.uni-koeln.de", "icon": "email" },
+    "contact": { "url": "mailto:andre.kaiser@wiso.uni-koeln.de", "icon": "email" },
     "profile": { "url": "https://wiso.uni-koeln.de/en/research/professors/professors-a-to-z/prof-dr-andre-kaiser", "icon": "website", "label": "University of Cologne profile" },
     "links": [
       { "url": "https://scholar.google.com/citations?user=s_GoU5sAAAAJ&hl=en", "icon": "scholar" }
@@ -230,9 +232,10 @@
     "position": "Professor of Political Psychology",
     "photo": "img/team/GS.jpg",
     "bio": "Professor of Political Psychology at the University of Amsterdam and co-director of the Hot Politics Lab. He studies how emotions and personality shape political behaviour, including polarisation, populism and the radical right, social identity, ideology, and democratic representation.",
-    "contact": { "url": "https://www.linkedin.com/in/gijs-schumacher-304221b/", "icon": "linkedin" },
+    "contact": { "url": "mailto:g.schumacher@uva.nl", "icon": "email" },
     "profile": { "url": "https://www.gijsschumacher.nl/", "icon": "website" },
     "links": [
+      { "url": "https://www.linkedin.com/in/gijs-schumacher-304221b/", "icon": "linkedin" },
       { "url": "https://scholar.google.com/citations?user=b0RJDxkAAAAJ&hl=en", "icon": "scholar" }
     ]
   },
@@ -243,9 +246,10 @@
     "position": "Assistant Professor of Management",
     "photo": "img/team/JV.jpg",
     "bio": "Assistant Professor of Management at Lehigh University's College of Business. His research investigates bias in judgment and behaviour across political, legal, and organisational settings, including political cognition, misinformation and conspiracy beliefs, extremism, prejudice regulation, leadership, and science communication.",
-    "contact": { "url": "https://www.linkedin.com/in/joseph-vitriol-01414436/", "icon": "linkedin" },
+    "contact": { "url": "mailto:jov316@lehigh.edu", "icon": "email" },
     "profile": { "url": "https://www.joevitriol.com/", "icon": "website" },
     "links": [
+      { "url": "https://www.linkedin.com/in/joseph-vitriol-01414436/", "icon": "linkedin" },
       { "url": "https://business.lehigh.edu/directory/joseph-vitriol", "icon": "website", "label": "Lehigh University profile" },
       { "url": "https://scholar.google.com/citations?user=EvKQySAAAAAJ&hl=en", "icon": "scholar" },
       { "url": "https://osf.io/cjdgs/", "icon": "osf" }
@@ -258,9 +262,10 @@
     "position": "Associate Professor",
     "photo": "img/team/GM.jpg",
     "bio": "Associate Professor at Université Clermont Auvergne. Her research examines social identity, perceived threats, group polarisation, collective action, collective narcissism, political extremism, and other processes that shape intergroup relations.",
-    "contact": { "url": "https://www.linkedin.com/in/gaelle-marinthe-980515a4/", "icon": "linkedin" },
+    "contact": { "url": "mailto:gaelle.marinthe@uca.fr", "icon": "email" },
     "profile": { "url": "https://www.lapsco.fr/marinthe-gaelle.html", "icon": "website", "label": "LAPSCO profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/gaelle-marinthe-980515a4/", "icon": "linkedin" },
       { "url": "https://orcid.org/0000-0002-1969-1783", "icon": "orcid" },
       { "url": "https://www.researchgate.net/profile/Gaelle-Marinthe", "icon": "researchgate" },
       { "url": "https://cv.hal.science/gaelle-marinthe", "icon": "cv", "label": "HAL curriculum vitae" }
@@ -273,9 +278,10 @@
     "position": "Professor of Psychological Methods",
     "photo": "img/team/HVM.jpg",
     "bio": "Professor of Psychological Methods specializing in formalization and testing of psychological theories in cognition, attitudes, and intelligence. ERC grant recipient.",
-    "contact": { "url": "https://www.linkedin.com/in/han-l-j-van-der-maas-966b7111/", "icon": "linkedin" },
+    "contact": { "url": "mailto:h.l.j.vandermaas@uva.nl", "icon": "email" },
     "profile": { "url": "https://www.uva.nl/en/profile/m/a/h.l.j.vandermaas/h.l.j.vandermaas.html", "icon": "website", "label": "University of Amsterdam profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/han-l-j-van-der-maas-966b7111/", "icon": "linkedin" },
       { "url": "https://scholar.google.com/citations?user=yL2EByAAAAJ&hl=en", "icon": "scholar" }
     ]
   },
@@ -286,9 +292,10 @@
     "position": "Assistant Professor",
     "photo": "img/team/BA.jpg",
     "bio": "Assistant Professor researching the influence of culture and cultural values on adolescent/youth development, mental wellbeing, and risk behavior.",
-    "contact": { "url": "https://www.linkedin.com/in/birol-akkus-ab0b8b11/", "icon": "linkedin" },
+    "contact": { "url": "mailto:b.akkus@uu.nl", "icon": "email" },
     "profile": { "url": "https://www.uu.nl/staff/BAkkus", "icon": "website", "label": "Utrecht University profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/birol-akkus-ab0b8b11/", "icon": "linkedin" },
       { "url": "https://research-portal.uu.nl/en/persons/birol-akkus/", "icon": "website", "label": "Utrecht research portal" }
     ]
   },
@@ -299,9 +306,10 @@
     "position": "Postdoctoral Researcher",
     "photo": "img/team/TN.jpg",
     "bio": "Postdoctoral researcher with the Governance and Pluralism team at Erasmus University Rotterdam. His research examines polarisation, interethnic attitudes, ethnic identity, intergroup contact, psychological ownership beliefs, and radical-right voting.",
-    "contact": { "url": "https://www.linkedin.com/in/tom-nijs/", "icon": "linkedin" },
+    "contact": { "url": "mailto:t.nijs@essb.eur.nl", "icon": "email" },
     "profile": { "url": "https://www.eur.nl/people/tom-nijs", "icon": "website", "label": "Erasmus University profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/tom-nijs/", "icon": "linkedin" },
       { "url": "https://scholar.google.com/citations?user=5yV3beUAAAAJ&hl=en", "icon": "scholar" },
       { "url": "https://pure.eur.nl/en/persons/d1460560-e82f-4033-ba31-b1575db03df4", "icon": "website", "label": "Erasmus research portal" }
     ]
@@ -313,9 +321,10 @@
     "position": "Assistant Professor",
     "photo": "img/team/MVL.jpg",
     "bio": "Assistant Professor researching social psychology of immigration and refugee integration, examining inclusion/exclusion of migrants through an interdisciplinary lens.",
-    "contact": { "url": "https://www.linkedin.com/in/metavanderlinden/", "icon": "linkedin" },
+    "contact": { "url": "mailto:m.vanderlinden3@uu.nl", "icon": "email" },
     "profile": { "url": "https://www.uu.nl/staff/MvanderLinden", "icon": "website", "label": "Utrecht University profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/metavanderlinden/", "icon": "linkedin" },
       { "url": "https://research-portal.uu.nl/en/persons/meta-van-der-linden/", "icon": "website", "label": "Utrecht research portal" }
     ]
   },
@@ -326,8 +335,11 @@
     "position": "Professor of Psychology and Centre Director",
     "photo": "img/team/manos-tsakiris.jpg",
     "bio": "Professor of Psychology at Royal Holloway and Director of the Centre for the Politics of Feelings at the School of Advanced Study, University of London. His interdisciplinary research connects the bodily self, emotion, social cognition, and the role of feelings in political life.",
-    "contact": { "url": "https://x.com/manos_tsakiris", "icon": "twitter" },
-    "profile": { "url": "https://www.politics-of-feelings.com/", "icon": "website" }
+    "contact": { "url": "mailto:manos.tsakiris@sas.ac.uk", "icon": "email" },
+    "profile": { "url": "https://www.politics-of-feelings.com/", "icon": "website" },
+    "links": [
+      { "url": "https://x.com/manos_tsakiris", "icon": "twitter" }
+    ]
   },
   {
     "name": "Tobias H. Stark",
@@ -336,8 +348,11 @@
     "position": "Associate Professor",
     "photo": "img/team/TS.jpg",
     "bio": "Associate Professor at Utrecht University. He studies inequality, ethnic prejudice, national identities, discrimination, and interethnic relations, combining social-network analysis with experiments and other quantitative methods.",
-    "contact": { "url": "https://www.linkedin.com/in/tobiasstark/", "icon": "linkedin" },
-    "profile": { "url": "https://www.tobiasstark.nl/", "icon": "website" }
+    "contact": { "url": "mailto:t.h.stark@uu.nl", "icon": "email" },
+    "profile": { "url": "https://www.tobiasstark.nl/", "icon": "website" },
+    "links": [
+      { "url": "https://www.linkedin.com/in/tobiasstark/", "icon": "linkedin" }
+    ]
   },
   {
     "name": "Verena Seibel",
@@ -346,9 +361,10 @@
     "position": "Associate Professor",
     "photo": "img/team/VS.jpg",
     "bio": "Associate Professor of Interdisciplinary Social Science at Utrecht University. Her research examines how migrants navigate institutions, social rights, economic uncertainty, and social networks, and how those processes shape social integration and access to welfare services.",
-    "contact": { "url": "https://www.linkedin.com/in/verena-seibel-7bb54aa/", "icon": "linkedin" },
+    "contact": { "url": "mailto:v.m.k.seibel@uu.nl", "icon": "email" },
     "profile": { "url": "https://www.verenaseibel.com/", "icon": "website" },
     "links": [
+      { "url": "https://www.linkedin.com/in/verena-seibel-7bb54aa/", "icon": "linkedin" },
       { "url": "https://www.uu.nl/staff/VMKSeibel", "icon": "website", "label": "Utrecht University profile" },
       { "url": "https://scholar.google.com/citations?hl=en&user=uSwZs3IAAAAJ", "icon": "scholar" }
     ]
@@ -360,9 +376,10 @@
     "position": "Associate Professor of Comparative Politics",
     "photo": "img/team/ER.jpg",
     "bio": "Associate Professor of Comparative Politics at the School of Governance at Utrecht University. Co-Director of the PPE College Utrecht. Research focuses on comparative politics and policy.",
-    "contact": { "url": "https://www.linkedin.com/in/ekaterina-rashkova-gerbrands/", "icon": "linkedin" },
+    "contact": { "url": "mailto:e.rashkova@uu.nl", "icon": "email" },
     "profile": { "url": "https://www.uu.nl/staff/ERashkovaGerbrands", "icon": "website", "label": "Utrecht University profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/ekaterina-rashkova-gerbrands/", "icon": "linkedin" },
       { "url": "https://research-portal.uu.nl/en/persons/ekaterina-rashkova-gerbrands/", "icon": "website", "label": "Utrecht research portal" }
     ]
   },
@@ -438,6 +455,7 @@
     "position": "Assistant Professor of Psychological Sciences",
     "photo": "img/team/quinnehtukqut-mclamore.jpg",
     "bio": "Assistant Professor in Psychological Sciences studying conflict narratives, group identities, conspiracy theories, and dehumanization.",
+    "contact": { "url": "mailto:qjmg97@missouri.edu", "icon": "email" },
     "profile": { "url": "https://psychology.missouri.edu/people/mclamore", "icon": "website", "label": "University of Missouri faculty profile" },
     "links": [
       { "url": "https://scholar.google.com/citations?user=-K4hkmsAAAAJ&hl=en", "icon": "scholar" }
