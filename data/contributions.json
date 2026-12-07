@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-18T23:50:00+01:00",
-  "source": "local-evidence-review",
+  "generated_at": "2026-12-07T17:58:41+01:00",
+  "source": "PI-directed public contribution update",
   "simulated": false,
   "records": [
     {
@@ -32,10 +32,6 @@
       "roles": ["Translation", "Country adaptation", "Validation", "Writing – review & editing"]
     },
     {
-      "full_name": "Flavio Azevedo", "affiliation": "Utrecht University", "orcid": "", "project_name": "PPBS Dutch translation and country adaptation", "project_url": "", "contribution_area": "Project leadership", "country": "Netherlands", "language": "Dutch", "translation_stage": "Completed team translation",
-      "roles": ["Conceptualization", "Project administration", "Supervision", "Country coordination", "Funding acquisition", "Resources"]
-    },
-    {
       "full_name": "Gaëlle Marinthe", "affiliation": "Université Clermont Auvergne", "orcid": "", "project_name": "PPBS French-Belgian translation and country adaptation", "project_url": "", "contribution_area": "Translation & country adaptation", "country": "Belgium / France", "language": "French", "translation_stage": "Final translation files delivered",
       "funding_statement": "Supported through PPBS and country-team resources; public acknowledgement wording is under review.",
       "verification_status": "Final files and team correspondence identify the translation team; the public snapshot remains open to contributor correction or confirmation.",
@@ -48,10 +44,6 @@
     {
       "full_name": "Paul Bertin", "affiliation": "", "orcid": "", "project_name": "PPBS French-Belgian translation and country adaptation", "project_url": "", "contribution_area": "Translation & country adaptation", "country": "Belgium / France", "language": "French", "translation_stage": "Final translation files delivered",
       "roles": ["Translation", "Country adaptation", "Political/context review", "Validation", "Writing – review & editing"]
-    },
-    {
-      "full_name": "Flavio Azevedo", "affiliation": "Utrecht University", "orcid": "", "project_name": "PPBS French-Belgian translation and country adaptation", "project_url": "", "contribution_area": "Project leadership", "country": "Belgium / France", "language": "French", "translation_stage": "Final translation files delivered",
-      "roles": ["Conceptualization", "Project administration", "Supervision", "Country coordination", "Funding acquisition", "Resources"]
     },
     {
       "full_name": "Flavio Azevedo", "affiliation": "Utrecht University", "orcid": "", "project_name": "PPBS programme funding and resource support", "project_url": "", "contribution_area": "Funding & resources", "country": "", "language": "", "translation_stage": "",
@@ -70,11 +62,20 @@
     {"full_name":"Ili Ma","affiliation":"Leiden University","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
     {"full_name":"Olivier Klein","affiliation":"Université libre de Bruxelles","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
     {"full_name":"Gaëlle Marinthe","affiliation":"Université Clermont Auvergne","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
+    {"full_name":"Nick Carnes","affiliation":"Duke University","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
+    {"full_name":"Tobias Rothmund","affiliation":"Friedrich Schiller University Jena","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
+    {"full_name":"Christopher S. Parker","affiliation":"University of California, Santa Barbara","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
+    {"full_name":"Jussi Valtonen","affiliation":"University of the Arts Helsinki","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
+    {"full_name":"Ben Saunders","affiliation":"Long Island University","orcid":"","project_name":"PPBS programme funding and resource support","project_url":"","contribution_area":"Funding & resources","country":"","language":"","translation_stage":"","roles":["Funding support","Resources"]},
     {
-      "full_name": "Flavio Azevedo", "affiliation": "Utrecht University", "orcid": "", "project_name": "Flagship PPBS manuscript", "project_url": "", "contribution_area": "Manuscript", "country": "", "language": "English", "translation_stage": "",
+      "full_name": "Flavio Azevedo", "affiliation": "Utrecht University", "orcid": "", "project_name": "PPBS manuscript", "project_url": "", "contribution_area": "Manuscript", "country": "", "language": "English", "translation_stage": "",
       "funding_statement": "PPBS programme funding and resources; manuscript-specific acknowledgement wording remains to be finalized.",
-      "verification_status": "Initial Tenzing record. The manuscript repository was unavailable for review, so additional contributors and output-specific roles are intentionally not inferred.",
+      "verification_status": "Public working record updated at the PI's direction. Contributor roles remain open to review and correction.",
       "roles": ["Conceptualization", "Funding acquisition", "Project administration", "Resources", "Supervision", "Writing – original draft", "Writing – review & editing"]
-    }
+    },
+    {"full_name":"Jasmin Hagemann","affiliation":"Luiss University, Rome","orcid":"","project_name":"PPBS manuscript","project_url":"","contribution_area":"Manuscript","country":"","language":"English","translation_stage":"","roles":["Writing – review & editing"]},
+    {"full_name":"Sophie Hetche","affiliation":"Max Planck Institute for the Study of Crime, Security and Law","orcid":"","project_name":"PPBS manuscript","project_url":"","contribution_area":"Manuscript","country":"","language":"English","translation_stage":"","roles":["Writing – review & editing"]},
+    {"full_name":"Ana Clara Ebert","affiliation":"Vrije Universiteit Amsterdam","orcid":"","project_name":"PPBS manuscript","project_url":"","contribution_area":"Manuscript","country":"","language":"English","translation_stage":"","roles":["Writing – review & editing"]},
+    {"full_name":"Lukas Wallrich","affiliation":"Birkbeck, University of London","orcid":"","project_name":"PPBS manuscript","project_url":"","contribution_area":"Manuscript","country":"","language":"English","translation_stage":"","roles":["Writing – review & editing"]}
   ]
 }

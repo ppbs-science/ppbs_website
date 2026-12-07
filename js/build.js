@@ -348,7 +348,11 @@ function buildContributionRegister() {
       : escapeHTML(project.project_name);
     const funding = project.funding_statement ? `<p class="contribution-funding"><strong>Funding and resources:</strong> ${escapeHTML(project.funding_statement)}</p>` : '';
     const verification = project.verification_status ? `<p class="contribution-verification"><strong>Evidence status:</strong> ${escapeHTML(project.verification_status)}</p>` : '';
-    const entries = project.entries.sort((a, b) => a.full_name.localeCompare(b.full_name)).map((entry) => {
+    const entries = project.entries.sort((a, b) => {
+      const aIsPI = a.full_name === 'Flavio Azevedo';
+      const bIsPI = b.full_name === 'Flavio Azevedo';
+      return Number(aIsPI) - Number(bIsPI) || a.full_name.localeCompare(b.full_name);
+    }).map((entry) => {
       const name = entry.orcid
         ? `<a href="https://orcid.org/${encodeURIComponent(entry.orcid)}" target="_blank" rel="noopener">${escapeHTML(entry.full_name)}</a>`
         : escapeHTML(entry.full_name);

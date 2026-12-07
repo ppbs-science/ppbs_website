@@ -246,8 +246,27 @@ function validateBuildOutput() {
   }
 }
 
+function validateContributionDisplay() {
+  const file = path.join(SITE, 'contributions.html');
+  if (!fs.existsSync(file)) return;
+  const html = fs.readFileSync(file, 'utf8');
+  const cards = [...html.matchAll(/<article class="contribution-card"[\s\S]*?<\/article>/g)];
+  if (!cards.length) fail('contributions.html: no project cards were rendered');
+  for (const [index, match] of cards.entries()) {
+    const list = match[0].match(/<ul>([\s\S]*?)<\/ul>/)?.[1] || '';
+    const names = [...list.matchAll(/<li><div><strong>([\s\S]*?)<\/strong>/g)]
+      .map((item) => item[1].replace(/<[^>]*>/g, ''));
+    const piIndex = names.indexOf('Flavio Azevedo');
+    if (piIndex >= 0 && piIndex !== names.length - 1) {
+      fail(`contributions.html: Flavio Azevedo must be last in project card ${index + 1}`);
+    }
+  }
+  if (/\bflagship\b/i.test(html)) fail('contributions.html: obsolete Flagship wording remains');
+}
+
 validateJsonData();
 validateBuildOutput();
+validateContributionDisplay();
 validateLocalReferences();
 validateExternalLinkSafety();
 

@@ -26,7 +26,7 @@
 <section class="mentorship-section project-studio" id="project-studio">
   <div class="section-kicker">02 · Project studio</div>
   <h2>Many questions can enter through this door</h2>
-  <p class="section-intro">A PPBS project can begin with a published claim, a measurement problem, an unexplained difference between places or periods, or a pattern that deserves a stronger test. The programme adapts the layered verification logic being developed in ARISE: reproduce the result, test reasonable alternatives, examine an independent sample, and then ask where the pattern travels.</p>
+  <p class="section-intro">A PPBS project can begin with a published claim, a measurement problem, an unexplained difference between places or periods, or a pattern that deserves a stronger test. Our developing <a href="methodology.html">verification framework</a> asks teams to reproduce a result, test reasonable alternatives, examine an independent sample, and then ask where the pattern travels.</p>
   <div class="project-ladder" aria-label="Six families of projects supported by the programme">
     <article><span>01</span><h3>Reproduce</h3><p>Rebuild a published or internal result from its data, code, construct definitions, and sample decisions. Discrepancies become documented learning rather than a contest.</p></article>
     <article><span>02</span><h3>Stress-test</h3><p>Map how conclusions respond to defensible choices in exclusions, scoring, covariates, estimands, models, missing-data handling, or weighting.</p></article>
