@@ -1,1 +1,1 @@
-Each report provides a transparent, reproducible analysis of a specific political-psychological construct measured in the PPBS surveys. Reports include descriptive statistics, scale reliability, and visualizations.
+Choose a construct and year to open an interactive report. Reports show item and scale summaries, reliability checks, and visualizations where those analyses are available. The [methodology page](methodology.html) explains how the samples were collected.

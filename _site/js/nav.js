@@ -51,15 +51,15 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
-  // Keep visitors on the PPBS site when they follow an external source.
-  // Internal, same-origin, anchor, mailto, and telephone links are untouched.
+  // Keep the current page open when visitors follow any page link, including
+  // report links. Email and telephone links continue to use their native apps.
   document.querySelectorAll('a[href]').forEach(function (anchor) {
     var href = anchor.getAttribute('href');
-    if (!href || href.charAt(0) === '#' || /^(mailto:|tel:)/i.test(href)) return;
+    if (!href || /^(mailto:|tel:|javascript:|data:)/i.test(href)) return;
 
     try {
       var destination = new URL(href, window.location.href);
-      if (!/^https?:$/.test(destination.protocol) || destination.origin === window.location.origin) return;
+      if (!/^https?:$/.test(destination.protocol)) return;
 
       anchor.setAttribute('target', '_blank');
       var rel = new Set((anchor.getAttribute('rel') || '').split(/\s+/).filter(Boolean));

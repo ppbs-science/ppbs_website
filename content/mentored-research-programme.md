@@ -18,7 +18,7 @@
   <div class="purpose-principles" aria-label="What the programme promises">
     <article><strong>Lead your question</strong><p>The selected researcher ordinarily remains the intellectual lead and intended first author.</p></article>
     <article><strong>Receive useful review</strong><p>Every eligible proposal receives a decision, concise reasons, and structured developmental feedback.</p></article>
-    <article><strong>Use the methods the question needs</strong><p>No inferential school receives automatic priority. Choices follow the question, design, estimand, and data.</p></article>
+    <article><strong>Use the methods the question needs</strong><p>Choose methods that fit the question, design, target quantity, and available data.</p></article>
     <article><strong>Follow a results-agnostic pathway</strong><p>Review focuses on rigor, transparency, interpretation, and learning across supported, unsupported, uncertain, and practically negligible findings.</p></article>
   </div>
 </section>
@@ -28,7 +28,7 @@
   <h2>Many questions can enter through this door</h2>
   <p class="section-intro">A PPBS project can begin with a published claim, a measurement problem, an unexplained difference between places or periods, or a pattern that deserves a stronger test. Our developing <a href="methodology.html">verification framework</a> asks teams to reproduce a result, test reasonable alternatives, examine an independent sample, and then ask where the pattern travels.</p>
   <div class="project-ladder" aria-label="Six families of projects supported by the programme">
-    <article><span>01</span><h3>Reproduce</h3><p>Rebuild a published or internal result from its data, code, construct definitions, and sample decisions. Discrepancies become documented learning rather than a contest.</p></article>
+    <article><span>01</span><h3>Reproduce</h3><p>Rebuild a published or internal result from its data, code, construct definitions, and sample decisions. Record discrepancies and investigate what caused them.</p></article>
     <article><span>02</span><h3>Stress-test</h3><p>Map how conclusions respond to defensible choices in exclusions, scoring, covariates, estimands, models, missing-data handling, or weighting.</p></article>
     <article><span>03</span><h3>Replicate</h3><p>Test a claim in an independent PPBS sample, a later wave, or another large survey whose measures support a defensible comparison.</p></article>
     <article><span>04</span><h3>Compare contexts</h3><p>Examine commonalities and differences across countries, cultures, political periods, survey infrastructures, or population groups. Contextual variation is a finding to explain.</p></article>
@@ -109,7 +109,7 @@
       <h3>Structured scientific review</h3>
       <p>Eligible ideas are reviewed against the same published criteria. Review combines scores with concise reasons, uncertainty, and suggestions. Scores are calibrated before use and should not be treated as mechanically precise.</p>
       <h3>Cohort construction</h3>
-      <p>The final decision considers proposal quality alongside developmental benefit, representation, portfolio balance, mentor fit, and the number of projects PPBS can responsibly support. These considerations are reported transparently rather than hidden inside a single score.</p>
+      <p>The final decision considers proposal quality, developmental benefit, representation, portfolio balance, mentor fit, and the number of projects PPBS can responsibly support. The decision record will explain how these factors were weighed.</p>
     </div>
     <div class="rubric-card">
       <h3>Proposed review dimensions</h3>
@@ -202,7 +202,7 @@
     <article><h3>Substantive reasoning</h3><p>Define the theoretical claim, plausible alternatives, political and cultural context, and what the project would add to cumulative knowledge.</p></article>
     <article><h3>Measurement</h3><p>Verify item wording, response options, construct validity, comparability across waves or groups, and the gap between a label and what the instrument can identify.</p></article>
     <article><h3>Design and inference</h3><p>Match claims to national quota cross-sections, independent confirmatory samples, or recontacts; specify target quantities, uncertainty, assumptions, and alternative explanations.</p></article>
-    <article><h3>Analytic robustness</h3><p>Use diagnostics, sensitivity analyses, multiverse or specification work, equivalence tests, Bayesian models, qualitative triangulation, or other tools when they answer a named vulnerability—not as ritual.</p></article>
+    <article><h3>Analytic robustness</h3><p>Choose diagnostics, sensitivity analyses, multiverse or specification work, equivalence tests, Bayesian models, qualitative triangulation, or other tools to test a specific vulnerability in the claim.</p></article>
     <article><h3>Computational reproducibility</h3><p>Use scripted workflows, version control, stable environments, clear codebooks, code review, and traceable outputs so another researcher can understand and, where permitted, reproduce the analysis.</p></article>
     <article><h3>Transparent reporting</h3><p>Report all registered analyses, separate confirmation from exploration, document deviations, share what can responsibly be shared, and make limitations visible beside the claims.</p></article>
   </div>
@@ -274,7 +274,7 @@
     </div>
     <div>
       <h3>The protocol should remain a living document</h3>
-      <p>The pilot will be versioned. Changes to selection, mentoring, access, authorship, review, or evaluation will be dated and explained so future cohorts can see what was learned rather than inheriting invisible rules.</p>
+      <p>The pilot will be versioned. Changes to selection, mentoring, access, authorship, review, or evaluation will be dated and explained so future cohorts can see what was learned and why the rules changed.</p>
     </div>
   </div>
 </section>

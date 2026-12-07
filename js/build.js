@@ -50,20 +50,11 @@ function renderMarkdown(mdContent) {
   return marked.parse(mdContent);
 }
 
-// External sources should open without replacing the PPBS page. Apply this at
-// build time so the behavior does not depend on JavaScript or browser caching.
-function decorateExternalLinks(html) {
-  return html.replace(/<a\b[^>]*\bhref\s*=\s*(["'])(https?:\/\/[^"']+)\1[^>]*>/gi, (tag, quote, href) => {
-    let destination;
-    try {
-      destination = new URL(href);
-    } catch {
-      return tag;
-    }
-
-    if (destination.hostname === 'ppbs.science' || destination.hostname.endsWith('.ppbs.science')) {
-      return tag;
-    }
+// Every page link opens a new tab, including links to PPBS reports. Apply
+// this at build time so it works without JavaScript and in report fragments.
+function decoratePageLinks(html) {
+  return html.replace(/<a\b[^>]*\bhref\s*=\s*(["'])([^"']+)\1[^>]*>/gi, (tag, quote, href) => {
+    if (/^(?:mailto:|tel:|javascript:|data:)/i.test(href.trim())) return tag;
 
     let updated = tag;
     if (/\btarget\s*=\s*(["'])[^"']*\1/i.test(updated)) {
@@ -182,7 +173,7 @@ function buildHomepage() {
     template = template.replace('{{content}}', content);
   }
 
-  fs.writeFileSync(path.join(SITE, 'index.html'), decorateExternalLinks(template));
+  fs.writeFileSync(path.join(SITE, 'index.html'), decoratePageLinks(template));
 }
 
 // --- Build report cards by scanning _site/reports/ subdirectories ---
@@ -623,7 +614,7 @@ function buildPage(page) {
   // Clean up any remaining template tags
   template = template.replace(/\{\{[^}]+\}\}/g, '');
 
-  fs.writeFileSync(path.join(SITE, `${page.id}.html`), decorateExternalLinks(template));
+  fs.writeFileSync(path.join(SITE, `${page.id}.html`), decoratePageLinks(template));
 }
 
 // --- Strip any existing site chrome from a report page ---------------------
@@ -749,7 +740,7 @@ function injectShellIntoSubdir(subdir, activePage) {
       }
 
       const relPath = path.relative(path.join(SITE), filePath);
-      fs.writeFileSync(filePath, decorateExternalLinks(html));
+      fs.writeFileSync(filePath, decoratePageLinks(html));
       console.log(`  Normalized L6 shell in ${relPath}`);
     }
   }
@@ -759,7 +750,7 @@ function injectShellIntoSubdir(subdir, activePage) {
 
 // Report item fragments are embedded by standalone reports and therefore do
 // not receive the full site shell. They still belong to the published site,
-// so apply the external-link policy recursively to every HTML fragment.
+// so apply the page-link policy recursively to every HTML fragment.
 function decorateLinksInSubdir(subdir) {
   const dir = path.join(SITE, subdir);
   if (!fs.existsSync(dir)) return;
@@ -770,7 +761,7 @@ function decorateLinksInSubdir(subdir) {
       if (entry.isDirectory()) {
         processDir(filePath);
       } else if (entry.name.endsWith('.html')) {
-        fs.writeFileSync(filePath, decorateExternalLinks(read(filePath)));
+        fs.writeFileSync(filePath, decoratePageLinks(read(filePath)));
       }
     }
   }

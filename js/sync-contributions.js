@@ -218,6 +218,9 @@ async function sync() {
   if (failures.length || errors.length) {
     throw new Error([...failures, ...errors].join('\n'));
   }
+  if (projects.length === 0 || records.length === 0) {
+    throw new Error('The live contribution source has no approved public projects or profiles; leaving the existing public snapshot unchanged.');
+  }
 
   records.sort((a, b) => a.surname.localeCompare(b.surname) || a.full_name.localeCompare(b.full_name) || a.project_name.localeCompare(b.project_name));
   fs.writeFileSync(OUTPUT, `${JSON.stringify({

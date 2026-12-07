@@ -1,1 +1,1 @@
-PPBS surveys more than 60 political and psychological constructs using full validated instruments. The table below lists constructs measured across the PPBS survey waves, with links to the reproducible report for each where available.
+The documented PPBS surveys cover more than 60 political and psychological constructs. Measures and item sets vary by wave and sample. Use the table to see where each construct was measured and to open its report where one is available.

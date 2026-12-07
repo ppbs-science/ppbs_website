@@ -194,9 +194,9 @@ function validateLocalReferences() {
   for (const item of broken) fail(`broken local reference: ${item}`);
 }
 
-function validateExternalLinkSafety() {
+function validatePageLinkTargets() {
   const htmlFiles = walk(SITE, (file) => file.endsWith('.html'));
-  const anchorPattern = /<a\b[^>]*\bhref\s*=\s*(["'])(https?:\/\/[^"']+)\1[^>]*>/gi;
+  const anchorPattern = /<a\b[^>]*\bhref\s*=\s*(["'])([^"']+)\1[^>]*>/gi;
 
   for (const htmlFile of htmlFiles) {
     const html = fs.readFileSync(htmlFile, 'utf8');
@@ -204,18 +204,12 @@ function validateExternalLinkSafety() {
     while ((match = anchorPattern.exec(html)) !== null) {
       const tag = match[0];
       const href = match[2];
-      let destination;
-      try {
-        destination = new URL(href);
-      } catch {
-        continue;
-      }
-      if (destination.hostname === 'ppbs.science' || destination.hostname.endsWith('.ppbs.science')) continue;
+      if (/^(?:mailto:|tel:|javascript:|data:)/i.test(href.trim())) continue;
 
       const target = tag.match(/\btarget\s*=\s*(["'])([^"']*)\1/i)?.[2];
       const rel = tag.match(/\brel\s*=\s*(["'])([^"']*)\1/i)?.[2].split(/\s+/) || [];
       if (target !== '_blank' || !rel.includes('noopener') || !rel.includes('noreferrer')) {
-        fail(`${path.relative(ROOT, htmlFile)}: unsafe external link attributes for ${href}`);
+        fail(`${path.relative(ROOT, htmlFile)}: page link must open a new tab safely: ${href}`);
       }
     }
   }
@@ -268,7 +262,7 @@ validateJsonData();
 validateBuildOutput();
 validateContributionDisplay();
 validateLocalReferences();
-validateExternalLinkSafety();
+validatePageLinkTargets();
 
 for (const message of warnings) console.warn(`WARNING: ${message}`);
 if (errors.length) {
