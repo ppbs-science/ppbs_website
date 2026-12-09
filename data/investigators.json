@@ -29,9 +29,10 @@
     "position": "Senior Lecturer in Organisational Psychology",
     "photo": "img/team/LW.jpg",
     "bio": "Senior Lecturer in Organisational Psychology at Birkbeck Business School. His research examines workforce diversity, intergroup contact, organisational performance, and how open and reproducible research can improve evidence about workplace culture.",
-    "contact": { "url": "https://www.linkedin.com/in/lukas-wallrich/", "icon": "linkedin" },
+    "contact": { "url": "mailto:l.wallrich@bbk.ac.uk", "icon": "email" },
     "profile": { "url": "https://www.lukaswallrich.coffee/", "icon": "website" },
     "links": [
+      { "url": "https://www.linkedin.com/in/lukas-wallrich/", "icon": "linkedin" },
       { "url": "https://scholar.google.com/citations?user=T473FrYAAAAJ", "icon": "scholar" },
       { "url": "https://www.lukaswallrich.coffee/media/CV_Lukas_Wallrich_academic.pdf", "icon": "cv" }
     ],
@@ -104,6 +105,7 @@
     "position": "Professor of Political Science",
     "photo": "img/team/CP.png",
     "bio": "Professor of Political Science at the University of California, Santa Barbara. His research examines American politics, identity, race and ethnicity, public opinion, political behaviour, and the sources and consequences of political polarisation.",
+    "contact": { "url": "mailto:csp@ucsb.edu", "icon": "email" },
     "profile": { "url": "https://christophersebastianparker.com/", "icon": "website" },
     "links": [
       { "url": "https://www.polsci.ucsb.edu/people/christopher-sebastian-parker", "icon": "website", "label": "UC Santa Barbara profile" },
@@ -117,9 +119,10 @@
     "position": "Full Professor of Psychology and Infectious Disease",
     "photo": "img/team/JT.png",
     "bio": "Full Professor of Psychology and Infectious Disease at Vrije Universiteit Amsterdam. Drawing on social and personality psychology, behavioural genetics, and evolutionary biology, his research examines disease avoidance, disgust, interpersonal value, interdependence, and political ideology.",
-    "contact": { "url": "https://x.com/joshtybur", "icon": "twitter" },
+    "contact": { "url": "mailto:j.m.tybur@vu.nl", "icon": "email" },
     "profile": { "url": "https://www.joshtybur.com/", "icon": "website" },
     "links": [
+      { "url": "https://x.com/joshtybur", "icon": "twitter" },
       { "url": "https://research.vu.nl/en/persons/joshua-tybur/", "icon": "website", "label": "VU research profile" },
       { "url": "https://orcid.org/0000-0002-0462-6508", "icon": "orcid" }
     ]
@@ -131,8 +134,11 @@
     "position": "Senior Behavioral Scientist",
     "photo": "img/team/PF.png",
     "bio": "Senior Behavioral Scientist at Busara and formerly an Assistant Professor at the University of Arkansas. His work uses meta-research, participatory methods, and research ethics to improve the quality and generalisability of behavioural science, with particular attention to social disparities and whose perspectives shape research.",
-    "contact": { "url": "https://www.linkedin.com/in/patrick-forscher-91163854", "icon": "linkedin" },
-    "profile": { "url": "https://patrickforscher.com/", "icon": "website" }
+    "contact": { "url": "mailto:patrick.forscher@busara.global", "icon": "email" },
+    "profile": { "url": "https://patrickforscher.com/", "icon": "website" },
+    "links": [
+      { "url": "https://www.linkedin.com/in/patrick-forscher-91163854", "icon": "linkedin" }
+    ]
   },
   {
     "name": "Tobias Rothmund",
@@ -141,8 +147,11 @@
     "position": "Professor of Communication and Media Psychology",
     "photo": "img/team/TR.png",
     "bio": "Professor at the Institute for Communication Science at Friedrich Schiller University, investigating psychological processes in media-mediated communication.",
-    "contact": { "url": "https://www.linkedin.com/in/tobias-rothmund-62250015", "icon": "linkedin" },
-    "profile": { "url": "https://www.uni-jena.de/ifkw-en/prof_dr_tobias_rothmund", "icon": "website" }
+    "contact": { "url": "mailto:tobias.rothmund@uni-jena.de", "icon": "email" },
+    "profile": { "url": "https://www.uni-jena.de/ifkw-en/prof_dr_tobias_rothmund", "icon": "website" },
+    "links": [
+      { "url": "https://www.linkedin.com/in/tobias-rothmund-62250015", "icon": "linkedin" }
+    ]
   },
   {
     "name": "Gabriel Gaudencio",
@@ -151,6 +160,7 @@
     "position": "Assistant Professor of Psychology",
     "photo": "img/team/GG.png",
     "bio": "Assistant Professor of Psychology at Universidade Presbiteriana Mackenzie in São Paulo. A clinical psychologist and neuroscientist, he studies moral decision-making, cooperation, brain stimulation, sensation and perception, and social neuroscience.",
+    "contact": { "url": "mailto:gabriel.rego@mackenzie.br", "icon": "email" },
     "profile": { "url": "https://scholar.google.com/citations?user=8O4g-dIAAAAJ&hl=pt-BR", "icon": "scholar" },
     "links": [
       { "url": "https://portal.mackenzie.br/es/pos-graduacao/mestrado-doutorado/sao-paulo-higienopolis/trastornos-del-desarrollo/cuerpo-docente", "icon": "website", "label": "Mackenzie faculty profile" }
@@ -210,9 +220,10 @@
     "position": "Assistant Professor of Economic Psychology",
     "photo": "img/team/LM.png",
     "bio": "Assistant Professor of Economic Psychology in the Social, Economic and Organisational Psychology unit at Leiden University. She studies how inequality, scarcity, fairness, and social context shape decision-making, cooperation, and intergroup relations.",
-    "contact": { "url": "https://www.linkedin.com/in/leticia-micheli-ba82b4378", "icon": "linkedin" },
+    "contact": { "url": "mailto:l.rettore.micheli@fsw.leidenuniv.nl", "icon": "email" },
     "profile": { "url": "https://leticiamicheli.github.io/", "icon": "website" },
     "links": [
+      { "url": "https://www.linkedin.com/in/leticia-micheli-ba82b4378", "icon": "linkedin" },
       { "url": "https://www.universiteitleiden.nl/en/staffmembers/leticia-rettore-micheli", "icon": "website", "label": "Leiden University profile" },
       { "url": "https://orcid.org/0000-0003-0066-8222", "icon": "orcid" }
     ]
@@ -390,8 +401,11 @@
     "position": "Professor of Public Policy and Political Science",
     "photo": "img/team/NC.jpg",
     "bio": "Professor at the Sanford School of Public Policy at Duke University with appointments in Political Science and Sociology. Research focuses on American politics, economic and social class inequality, and political representation.",
-    "contact": { "url": "https://www.linkedin.com/in/nicholas-carnes/", "icon": "linkedin" },
-    "profile": { "url": "https://people.duke.edu/~nwc8/", "icon": "website" }
+    "contact": { "url": "mailto:nicholas.carnes@duke.edu", "icon": "email" },
+    "profile": { "url": "https://people.duke.edu/~nwc8/", "icon": "website" },
+    "links": [
+      { "url": "https://www.linkedin.com/in/nicholas-carnes/", "icon": "linkedin" }
+    ]
   },
   {
     "name": "Iris Smal",
@@ -400,9 +414,10 @@
     "position": "PhD Candidate in Political Psychology",
     "photo": "img/team/IS.png",
     "bio": "PhD candidate in political psychology at the University of Amsterdam, affiliated with the Psychological Methods programme group. She uses complex-systems approaches to study how opinions, attitudes, and polarisation develop and change, and also works as a community manager for the Open Science Community Amsterdam.",
-    "contact": { "url": "https://www.linkedin.com/in/iris-smal-734977235/", "icon": "linkedin" },
+    "contact": { "url": "mailto:i.m.smal@uva.nl", "icon": "email" },
     "profile": { "url": "https://www.uva.nl/en/profile/s/m/i.m.smal/i.m.smal.html", "icon": "website", "label": "University of Amsterdam profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/iris-smal-734977235/", "icon": "linkedin" },
       { "url": "https://orcid.org/0000-0003-4511-9008", "icon": "orcid" },
       { "url": "https://www.researchgate.net/profile/Iris-Smal", "icon": "researchgate" }
     ]
@@ -414,6 +429,7 @@
     "position": "Postdoctoral Researcher",
     "photo": "img/team/RR.jpg",
     "bio": "Postdoctoral Researcher in the School of Humanities at Macquarie University. His research examines the psychology of belief, including religious and delusional beliefs and misinformation, combining cognitive science, reasoning research, and meta-science to study why beliefs form and persist.",
+    "contact": { "url": "mailto:robert.ross@mq.edu.au", "icon": "email" },
     "profile": { "url": "https://researchers.mq.edu.au/en/persons/robert-ross/", "icon": "website", "label": "Macquarie University profile" },
     "links": [
       { "url": "https://scholar.google.com/citations?user=i8EP79UAAAAJ&hl=en", "icon": "scholar" },
@@ -428,9 +444,10 @@
     "position": "Assistant Professor of Developmental and Educational Psychology",
     "photo": "img/team/ili-ma.jpg",
     "bio": "Assistant Professor of Developmental and Educational Psychology at Leiden University and Principal Investigator of the Cognition in Development Lab. Her research examines how adolescents learn from information, form beliefs, and make decisions, with particular attention to misinformation, social media, and resilience to online manipulation.",
-    "contact": { "url": "https://www.linkedin.com/in/ili-ma-2554b521/", "icon": "linkedin" },
+    "contact": { "url": "mailto:i.ma@fsw.leidenuniv.nl", "icon": "email" },
     "profile": { "url": "https://www.universiteitleiden.nl/en/staffmembers/ili-ma", "icon": "website", "label": "Leiden University profile" },
     "links": [
+      { "url": "https://www.linkedin.com/in/ili-ma-2554b521/", "icon": "linkedin" },
       { "url": "https://ili-ma.github.io/", "icon": "website", "label": "Cognition in Development Lab" },
       { "url": "https://scholar.google.com/citations?hl=nl&oi=ao&user=cYMcJXUAAAAJ", "icon": "scholar" },
       { "url": "https://orcid.org/0000-0003-2971-4085", "icon": "orcid" }
@@ -443,6 +460,7 @@
     "position": "Professor, Master's Programme in Writing",
     "photo": "img/team/jussi-valtonen.jpg",
     "bio": "Professor of writing and neuropsychologist whose work connects mental health, health humanities, narrative medicine, and the relationship between scientific evidence and clinical care.",
+    "contact": { "url": "mailto:jussi.valtonen@uniarts.fi", "icon": "email" },
     "profile": { "url": "https://www.uniarts.fi/henkilot/jussi-valtonen/", "icon": "website", "label": "University of the Arts Helsinki profile" },
     "links": [
       { "url": "https://orcid.org/0000-0002-5241-370X", "icon": "orcid" }
