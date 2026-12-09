@@ -16,6 +16,10 @@ function warn(message) {
   warnings.push(message);
 }
 
+function isPiName(name) {
+  return String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase() === 'flavio azevedo';
+}
+
 function readJson(filename) {
   const file = path.join(DATA, filename);
   try {
@@ -250,7 +254,7 @@ function validateContributionDisplay() {
     const list = match[0].match(/<ul>([\s\S]*?)<\/ul>/)?.[1] || '';
     const names = [...list.matchAll(/<li><div><strong>([\s\S]*?)<\/strong>/g)]
       .map((item) => item[1].replace(/<[^>]*>/g, ''));
-    const piIndex = names.indexOf('Flavio Azevedo');
+    const piIndex = names.findIndex(isPiName);
     if (piIndex >= 0 && piIndex !== names.length - 1) {
       fail(`contributions.html: Flavio Azevedo must be last in project card ${index + 1}`);
     }

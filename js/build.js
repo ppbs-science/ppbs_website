@@ -18,6 +18,10 @@ function readJSON(filePath) {
   return JSON.parse(read(filePath));
 }
 
+function isPiName(name) {
+  return String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase() === 'flavio azevedo';
+}
+
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
 }
@@ -340,8 +344,8 @@ function buildContributionRegister() {
     const funding = project.funding_statement ? `<p class="contribution-funding"><strong>Funding and resources:</strong> ${escapeHTML(project.funding_statement)}</p>` : '';
     const verification = project.verification_status ? `<p class="contribution-verification"><strong>Evidence status:</strong> ${escapeHTML(project.verification_status)}</p>` : '';
     const entries = project.entries.sort((a, b) => {
-      const aIsPI = a.full_name === 'Flavio Azevedo';
-      const bIsPI = b.full_name === 'Flavio Azevedo';
+      const aIsPI = isPiName(a.full_name);
+      const bIsPI = isPiName(b.full_name);
       return Number(aIsPI) - Number(bIsPI) || a.full_name.localeCompare(b.full_name);
     }).map((entry) => {
       const name = entry.orcid
