@@ -33,7 +33,7 @@ The same questionnaire brings competing explanations into view. Larger samples m
 
 ## How it began
 
-Flávio Azevedo sketched the idea in 2014 while completing his master’s. Political science had ANES and sociology had GSS; he wanted political psychologists to be able to compare their own theories and measures in a long, cumulative survey. He spent 2015 seeking support for the project, and the first collections began in 2016. The early questions concerned measurement, the relationships among constructs, meaningful effect sizes, and whether findings would hold in independent samples or different political periods. Those questions still guide the programme, which is now shaped by a wider community of researchers and contributors.
+PPBS aspires to be for political psychology what ANES has been for political science and GSS to sociology. Its aim is to enable political psychologists to compare their own theories and measures through a long, cumulative survey. The idea started in 2014 during a political psychology master’s and the first data collections began in 2016. The early questions concerned measurement, the relationships among constructs, meaningful effect sizes, and whether findings would hold in independent samples or different political periods. Those questions still guide the programme, which is now shaped by a wider community of researchers and contributors.
 
 ## Why PPBS?
 
